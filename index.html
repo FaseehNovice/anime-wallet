@@ -11,19 +11,24 @@
 </head>
 <body>
     <div class="navbar">
-        <h1 id="navbar-title">Anime Wallet</h1>
+        <div class="navbar-left">
+            <img src="assets/icon.png">
+            <h1 id="navbar-title">Anime Wallet</h1>
+        </div>
 
         <div class="search-bar">
-            <input type="text" placeholder="Search..">
+            <input id="animeInput" type="text" placeholder="Search..">
             <button id="search"><i class="fa-solid fa-magnifying-glass"></i></button>
+            <button onclick="addAnime()"><i class="fa-solid fa-plus"></i></button>
+            <button id="surprise"><i class="fa-regular fa-face-surprise"></i></button>
         </div>
-        
+
     </div>
-    <div id="anime-search"></div>
+
+    <div id="anime-search"><h2>Search Records</h2></div>
+
     <div id="list">
         <h2>Your Anime List</h2>
-        <input id="animeInput" type="text" placeholder="Add an anime...">
-        <button onclick="addAnime()"><i class="fa-solid fa-plus"></i></button>
         <div id="animes"></div>
     </div>
 </body>

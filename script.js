@@ -42,9 +42,7 @@ function renderItems() {
 
         const rmvbtn = document.createElement("button");
         rmvbtn.textContent = "remove"
-        rmvbtn.style.fontSize = "0.8rem"
-        rmvbtn.style.backgroundColor = "#09382f"
-        rmvbtn.style.color = "gray"
+        rmvbtn.className = "rmv"
         rmvbtn.onclick = () => removeAnime(idx);
 
         container.appendChild(rmvbtn);
